@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **Archived and consolidated into [robinbril/claude-code-harness](https://github.com/robinbril/claude-code-harness) (v2.0.0).** Active development continues there under `skills/{bouw,fix,polijst,speur,dicht,waak,keten}-loop/`.
+
 # Claude Loops
 
 Vijf gerichte loop-skills plus een orchestratie-chain voor Claude Code. Elke loop pakt een ander soort werk, en alle zes delen dezelfde discipline: de orchestrator implementeert nooit zelf, geheugen leeft op disk in plaats van in de context, elke check wordt herdraaid met een eigen exit code, en elke loop heeft een harde stopconditie zodat hij nooit eindeloos tokens verbrandt.
